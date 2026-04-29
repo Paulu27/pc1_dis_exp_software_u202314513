@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GestionMatriculas.Domain.Tests/GestionMatriculas.Domain.Tests.csproj" />
+  <Project Path="GestionMatriculas.Domain/GestionMatriculas.Domain.csproj" />
+</Solution>
